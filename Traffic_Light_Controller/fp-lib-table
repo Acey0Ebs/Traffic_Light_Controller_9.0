@@ -1,4 +1,4 @@
 (fp_lib_table
   (version 7)
-  (lib (name "my_footprints")(type "KiCad")(uri "${KIPRJMOD}/Traffic_Light_Controller_9.0/my_lib/my_footprints")(options "")(descr ""))
+  (lib (name "my_footprints")(type "KiCad")(uri "C:/Users/HomePC/Downloads/Logic_Lab_2/Kicad/KiCad_Traffic_Light_Controller/Traffic_Light_Controller_9.0/Traffic_Light_Controller_9.0/my_lib/my_footprints")(options "")(descr ""))
 )
